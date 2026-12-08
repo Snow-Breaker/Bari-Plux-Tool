@@ -12,7 +12,7 @@ BPT Android is **Coming Soon**. This guide covers the Windows application.
 
 ## 1. Get the installer
 
-Open the [official BPT product page](https://bariplux.com/tool) and follow its current download instructions. This GitHub repository contains public documentation; application installers are distributed through the official product channels.
+Open the [official BPT product page](https://bariplux.com/tool) and follow its current download instructions, or install Bari Plux Tool from the Microsoft Store. This GitHub repository contains public documentation; application installers are distributed through the official product channels.
 
 ## 2. Install and sign in
 
@@ -25,7 +25,7 @@ If installation or launch fails, use the [support guide](./SUPPORT.md).
 
 ## 3. Connect your setup
 
-1. Open Settings and select the emulator profile you use.
+1. Open Settings and select the emulator profile you use. GameLoop Beta (TAC) users can start from TAC Center.
 2. Launch the emulator and check its connection status in BPT.
 3. If detection fails, use the application's connection diagnostics or contact support with the emulator name and version.
 

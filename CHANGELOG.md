@@ -1,13 +1,39 @@
 # Changelog
 
-Confirmed public milestones for Bari Plux Tool. This is a summary, rather than a complete record of every patch. Current download availability and release details are maintained on the [official product page](https://bariplux.com/tool).
+Confirmed public milestones for Bari Plux Tool. This is a summary of major releases, rather than a complete record of every patch. Current download availability and release details are maintained on the [official product page](https://bariplux.com/tool).
 
-## Recent additions
+## 7 December 2026 — 3.5.0
 
-- In-game performance overlay.
-- Installed Files for emulators.
+- New TAC Center with search, clear groups and an Apply All bar.
+- DirectX and DirectX Flash renderers on TAC, Smart Scaling, sky colours, Stable FPS and optional official ReShade.
+- Render quality from 720p to 4K, device and graphics-chip profiles, recovery and install from PC.
+- Two independent Bari Plux watermarks (game picture and overlay).
+- Optional 3D colour icons, a Classic theme closer to BPTV2, smaller updates and a new updater window.
 
-These additions were confirmed by the creator. Individual release dates and version numbers are not assigned here.
+## 29 November 2026 — 3.4.1
+
+- Frame Generation v3, and Frame Generation on classic GameLoop 64/32.
+- Account page and one-click PUBG install on Chinese GameLoop.
+
+## 22 November 2026 — 3.4.0
+
+- Frame Generation (Beta), discount codes, iPad View keymap and full translation of the remaining text.
+
+## 7 November 2026 — Microsoft Store
+
+- Bari Plux Tool became available in the Microsoft Store.
+
+## 17–20 November 2026 — 3.3.4 to 3.3.8
+
+- AI Assistant, search that takes you to the feature, faster lobby chat and more reliable connection to Bari Plux services.
+
+## 1 November 2026 — 3.3.3
+
+- In-game performance overlay, Game Mode, GameLoop keymap import into TAC, safe close and seasonal effects.
+
+## October 2026 — 3.3.0 to 3.3.2
+
+- Installed Files for emulators and the Companion Agent.
 
 ## 12 October 2026 — WinUI 3 rewrite released
 

@@ -9,10 +9,11 @@ BPT started as a personal tool for PUBG Mobile graphics settings and GameLoop ke
 | Platform | Status | Official release |
 | :--- | :--- | :--- |
 | **PC / Original application** | First public release | 16 November 2025 |
-| **PC / WinUI 3 rewrite** | Released | 12 October 2026 |
+| **PC / WinUI 3 rewrite** | Released · current version **3.5.0** (7 December 2026) | 12 October 2026 |
+| **Microsoft Store** | Available | 7 November 2026 |
 | **Android** | **Coming Soon** | Not announced |
 
-<sub>Status updated: 21 October 2026.</sub>
+<sub>Status updated: 8 December 2026.</sub>
 
 ## Start here
 
@@ -26,11 +27,15 @@ BPT started as a personal tool for PUBG Mobile graphics settings and GameLoop ke
 
 ## BPT for Windows
 
-- **Graphics & controls:** FPS and graphics settings, Custom View, keymapping and control profiles.
-- **Performance:** optimization tools, Game Mode and an in-game performance overlay.
-- **Files & emulators:** Installed Files for emulators, file management, installation utilities, backup and restore.
-- **Connected features:** accounts, cloud backup, community chat, announcements and support.
-- **Everyday experience:** themes, updates and **27 languages**, including right-to-left interfaces.
+- **TAC Center:** one home for GameLoop Beta (TAC) with clear groups, search and an Apply All bar that shows what will change before it changes. Render quality from 720p to 4K, device and graphics-chip profiles, performance tuning, recovery and repair.
+- **Picture & engines:** DirectX and the lighter DirectX Flash renderer on TAC, Smart Scaling (FSR 1), anti-aliasing and sharpening, sky colours, Stable FPS and optional official ReShade.
+- **Frame Generation:** BPT's own frame generation for TAC and classic GameLoop 64/32.
+- **GameLoop Center & classic GameLoop:** emulator settings, safe close, one-click setup and PUBG install.
+- **Graphics & controls:** FPS and graphics settings, Save File Editor, Custom View, keymaps for every device that keep your own key changes.
+- **Performance:** optimization tools, Game Mode with an edge panel, and an in-game overlay with FPS, CPU, GPU and RAM.
+- **Files & emulators:** Installed Files, file management, Emulator Files backup and restore, Tools Library.
+- **Connected features:** accounts, cloud backup, AI Assistant, community chat, announcements and support.
+- **Everyday experience:** Fluent and Classic themes, optional 3D colour icons, small updates that download only changed files, and **28 languages**, including right-to-left interfaces.
 
 Feature availability varies by emulator, hardware and plan. FPS settings depend on game and device support.
 
@@ -49,7 +54,8 @@ Feature support depends on device capabilities and permissions. Some advanced fe
 3. **Summer 2026:** development of a larger WPF redesign with Game Mode and a file manager.
 4. **31 July 2026:** the developer / VIP preview prompted a rethink of the interface and a decision to rewrite with WinUI 3.
 5. **12 October 2026:** official release of the rewritten PC application.
-6. **Next:** Android and a more connected PC / mobile experience.
+6. **October to December 2026:** performance overlay, Game Mode, Frame Generation, TAC Center, DirectX on TAC and the Microsoft Store release.
+7. **Next:** Android and a more connected PC / mobile experience.
 
 [Case study: why I rewrote BPT with WinUI 3 →](./docs/wpf-to-winui3.md)
 

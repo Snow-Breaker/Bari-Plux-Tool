@@ -1,10 +1,11 @@
 # Roadmap
 
-**Status reviewed: 21 October 2026.** These are product directions, not a release schedule. Priorities and scope may change as development progresses.
+**Status reviewed: 8 December 2026.** These are product directions, not a release schedule. Priorities and scope may change as development progresses.
 
 | Focus | Status | Direction |
 | :--- | :--- | :--- |
-| **BPT for Windows** | Ongoing | Improve existing tools, performance, usability and compatibility, guided by reports and feedback. |
+| **BPT for Windows** | Ongoing | Improve existing tools, TAC and GameLoop support, Frame Generation, performance and compatibility, guided by reports and feedback. |
+| **Creator program** | In progress | Recognition and benefits for content creators who share Bari Plux. |
 | **BPT Android** | Coming Soon | Develop gaming tools, device and network insight, file management, backups and shared account features. |
 | **PC ↔ Android connection** | Planned | Bring both experiences together, including planned remote PC / GameLoop management. |
 | **Beyond BPT** | Longer-term exploration | Explore new products and brands in other areas of software. |
